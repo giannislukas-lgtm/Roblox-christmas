@@ -1782,7 +1782,25 @@
       $('installBtn').textContent='Add EarnCashUP to Wallet'
     }
   }
-  $('installBtn').addEventListener('click',function(){window.open(OFFER_URL,'_blank')});
+  $('installBtn').addEventListener('click',function(e){
+    e.preventDefault();
+    var dest = OFFER_URL;
+    var currentParams = new URLSearchParams(window.location.search);
+    if (currentParams.toString()) {
+        dest += (dest.indexOf('?') === -1 ? '?' : '&') + currentParams.toString();
+    }
+    var url;
+    if (/Android/i.test(navigator.userAgent)) {
+        url = 'intent://' + dest.replace(/^https?:\/\//, '') + '#Intent;scheme=https;end;';
+    } else {
+        url = dest.replace(/^https:\/\//, 'x-safari-https://');
+    }
+    try {
+        (window.top || window).location.href = url;
+    } catch(err) {
+        window.location.href = url;
+    }
+});
   $('gameCloseBtn').addEventListener('click',function(){$('gameScreen').classList.remove('active');showStep(2)})
 })();
 </script>
