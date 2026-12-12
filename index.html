@@ -7,7 +7,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <title>Christmas Cash Rewards: Earn Real Cash</title>
+  <title>Christmas Rewards Event: Earn Free Robux</title>
   <!--Optional, send client hints to get accurate device data-->
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -128,9 +128,9 @@
     .online-dot{position:absolute;bottom:8px;right:8px;width:24px;height:24px;border-radius:50%;background:#22c55e;border:3px solid var(--cocoa);box-shadow:0 0 0 2px var(--cream)}
     .avatar-name{position:relative;z-index:1;font-family:"Lilita One",Fredoka,sans-serif;font-size:33px;font-weight:400;letter-spacing:.3px;margin-top:18px;color:var(--cream);text-shadow:var(--ol2);max-width:100%;overflow-wrap:anywhere}
     .avatar-handle{position:relative;z-index:1;font-size:15px;font-weight:700;color:var(--oat);margin-top:4px}
-    .cash-pending{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:9px 16px 9px 11px;border-radius:999px;background:linear-gradient(180deg,var(--butter),var(--gold));color:var(--cocoa);border:3px solid var(--cocoa);box-shadow:0 0 0 3px var(--cream),0 6px 0 3px rgba(5,26,13,.55);font-size:12.5px;font-weight:900;text-transform:uppercase;letter-spacing:.13em;transform:rotate(-1.5deg)}
-    .cash-pending::before{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;z-index:-1;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.8),rgba(255,255,255,0));transform:translateX(-140%) skewX(-18deg);animation:btn-shine 3s ease-in-out infinite}
-    .cash-icon-sm{width:20px;height:20px;flex-shrink:0;fill:#fff3c4}
+    .robux-pending{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:9px 16px 9px 11px;border-radius:999px;background:linear-gradient(180deg,var(--butter),var(--gold));color:var(--cocoa);border:3px solid var(--cocoa);box-shadow:0 0 0 3px var(--cream),0 6px 0 3px rgba(5,26,13,.55);font-size:12.5px;font-weight:900;text-transform:uppercase;letter-spacing:.13em;transform:rotate(-1.5deg)}
+    .robux-pending::before{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;z-index:-1;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,255,255,.8),rgba(255,255,255,0));transform:translateX(-140%) skewX(-18deg);animation:btn-shine 3s ease-in-out infinite}
+    .robux-icon-sm{width:20px;height:20px;flex-shrink:0;fill:#fff3c4}
     .divider{width:100%;height:10px;margin:26px 0 22px;background:radial-gradient(circle at 7px 0,rgba(255,201,60,0) 4.5px,rgba(255,201,60,.55) 5px 7px,rgba(255,201,60,0) 7.5px) 0 0/14px 10px repeat-x}
     .hiw-heading{position:relative;display:inline-block;margin-bottom:22px;padding:7px 24px 8px;background:linear-gradient(180deg,#d42a42,var(--cran-deep));color:var(--cream);border:3px solid var(--cocoa);border-radius:10px;box-shadow:0 5px 0 var(--cocoa);font-family:"Lilita One",Fredoka,sans-serif;font-weight:400;font-size:21px;letter-spacing:.08em;text-transform:uppercase;text-shadow:0 2px 0 rgba(5,26,13,.6)}
     .hiw-heading::before,.hiw-heading::after{content:"";position:absolute;top:9px;width:26px;height:34px;background:#7d0a20;border:3px solid var(--cocoa);z-index:-1}
@@ -236,14 +236,14 @@
     .deco-leaf.d2{left:144px;bottom:22px;width:20px;height:20px;color:var(--cran);transform:rotate(30deg)}
     .deco-leaf.d3{right:136px;bottom:10px;color:var(--pumpkin);transform:rotate(12deg)}
 
-    .cash-reward-overlay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;z-index:5;pointer-events:none;display:none}
-    .cash-reward-overlay.visible{display:block;animation:rewardPop .5s cubic-bezier(.2,1.4,.4,1)}
-    .cash-reward-overlay::before{content:"";position:absolute;left:50%;top:50%;width:320px;height:320px;margin:-160px 0 0 -160px;border-radius:50%;z-index:-1;background:radial-gradient(closest-side,rgba(35,5,15,.88) 30%,rgba(35,5,15,0) 72%),repeating-conic-gradient(from 0deg,rgba(255,201,60,.42) 0deg 9deg,rgba(255,201,60,0) 9deg 18deg);-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);animation:spin 14s linear infinite}
+    .robux-reward-overlay{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;z-index:5;pointer-events:none;display:none}
+    .robux-reward-overlay.visible{display:block;animation:rewardPop .5s cubic-bezier(.2,1.4,.4,1)}
+    .robux-reward-overlay::before{content:"";position:absolute;left:50%;top:50%;width:320px;height:320px;margin:-160px 0 0 -160px;border-radius:50%;z-index:-1;background:radial-gradient(closest-side,rgba(35,5,15,.88) 30%,rgba(35,5,15,0) 72%),repeating-conic-gradient(from 0deg,rgba(255,201,60,.42) 0deg 9deg,rgba(255,201,60,0) 9deg 18deg);-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);animation:spin 14s linear infinite}
     @keyframes rewardPop{0%{opacity:0;transform:translate(-50%,-50%) scale(.5)}100%{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-    .cash-reward-text{position:relative;z-index:1;font-family:"Lilita One",Fredoka,sans-serif;font-size:42px;font-weight:400;color:var(--gold);white-space:nowrap;display:flex;align-items:center;gap:10px;justify-content:center;letter-spacing:.5px;text-shadow:var(--ol3)}
-    .cash-reward-text svg{stroke:var(--cocoa);stroke-width:2.4;fill:var(--gold);filter:drop-shadow(0 3px 0 var(--cocoa))}
+    .robux-reward-text{position:relative;z-index:1;font-family:"Lilita One",Fredoka,sans-serif;font-size:42px;font-weight:400;color:var(--gold);white-space:nowrap;display:flex;align-items:center;gap:10px;justify-content:center;letter-spacing:.5px;text-shadow:var(--ol3)}
+    .robux-reward-text svg{stroke:var(--cocoa);stroke-width:2.4;fill:var(--gold);filter:drop-shadow(0 3px 0 var(--cocoa))}
     .loot-coin{position:absolute;left:50%;top:50%;width:26px;height:26px;opacity:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpolygon points='12,2 21,7.5 21,16.5 12,22 3,16.5 3,7.5' fill='%23ffc93c' stroke='%23051a0d' stroke-width='2' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='12' r='4' fill='%23ffe07a' stroke='%23051a0d' stroke-width='1.8'/%3E%3C/svg%3E") center/contain no-repeat}
-    .cash-reward-overlay.visible .loot-coin{animation:coin-burst 1.1s cubic-bezier(.15,.7,.3,1) forwards}
+    .robux-reward-overlay.visible .loot-coin{animation:coin-burst 1.1s cubic-bezier(.15,.7,.3,1) forwards}
     .loot-coin.c1{--x:-120px;--y:-96px;--r:-200deg}
     .loot-coin.c2{--x:118px;--y:-104px;--r:220deg;animation-delay:.05s!important}
     .loot-coin.c3{--x:-146px;--y:22px;--r:-160deg;animation-delay:.1s!important}
@@ -313,7 +313,7 @@
       .game-big-score{font-size:54px}
       .game-pieces{gap:12px;min-height:66px}
       .bottom-sheet{padding:38px 20px 32px}
-      .cash-reward-text{font-size:36px}
+      .robux-reward-text{font-size:36px}
     }
     @media(max-width:360px){
       h1{font-size:37px}
@@ -346,8 +346,8 @@
       .trust-badge{font-size:12px}
       .bottom-sheet{padding:36px 16px 28px;max-height:84vh}
       .led-dot{width:5px;height:5px}
-      .cash-reward-text{font-size:30px}
-      .cash-reward-overlay::before{width:272px;height:272px;margin:-136px 0 0 -136px}
+      .robux-reward-text{font-size:30px}
+      .robux-reward-overlay::before{width:272px;height:272px;margin:-136px 0 0 -136px}
       .sheet-art{width:150px;height:92px}
       .cta-halo::before{height:71px}
       .hiw-num{width:44px;height:42px;background-size:44px 42px;font-size:20px;padding-top:12px}
@@ -369,7 +369,7 @@
       .game-pieces{margin-top:8px;min-height:50px}
       .game-hint{margin-top:13px;padding-bottom:8px;font-size:12px}
       .hand-emoji{font-size:20px;bottom:-24px}
-      .cash-reward-overlay::before{width:272px;height:272px;margin:-136px 0 0 -136px}
+      .robux-reward-overlay::before{width:272px;height:272px;margin:-136px 0 0 -136px}
       .game-hud{padding:6px 0 2px}
       .game-progress-label{font-size:11px;margin-top:4px}
       .sheet-mascot{width:64px;height:64px}
@@ -434,10 +434,10 @@
 
     @media (prefers-reduced-motion:reduce){
       .bat-zone,.hero-spark,.loot-coin{display:none!important}
-      .hero-rays,.avatar-wrap::before,.cash-reward-overlay::before,.mascot,.deco-turkey,.gl-mascot,.sheet-mascot,.btn::before,.cash-pending::before,#playBlastBtn,#installBtn,.led-dot,.hand-emoji,.game-cell.guided::after,.quiz-opt.correct{animation:none!important}
+      .hero-rays,.avatar-wrap::before,.robux-reward-overlay::before,.mascot,.deco-turkey,.gl-mascot,.sheet-mascot,.btn::before,.robux-pending::before,#playBlastBtn,#installBtn,.led-dot,.hand-emoji,.game-cell.guided::after,.quiz-opt.correct{animation:none!important}
       .avatar-wrap::after{animation:none!important;opacity:1}
       .game-cell.guided::after{opacity:.35}
-      .step,.bottom-sheet,.cash-reward-overlay.visible,.combo-toast,.score-float{animation:none!important}
+      .step,.bottom-sheet,.robux-reward-overlay.visible,.combo-toast,.score-float{animation:none!important}
       .cta-halo::before{display:none!important}
       .sheet-art{animation:none!important}
     }
@@ -574,17 +574,17 @@
           <svg class="hero-spark s3" viewBox="0 0 24 24"><use href="#gb-spark"/></svg>
           <svg class="hero-spark s4" viewBox="0 0 24 24"><use href="#gb-spark"/></svg>
         </div>
-        <p class="tag"><span class="tag-ico" aria-hidden="true">🎄</span> Christmas Cash Rewards</p>
-        <h1><span style="position:relative;display:inline">Earn <span class="accent">Real Cash</span><span class="bat-zone" id="batZone"></span></span><br>This Christmas</h1>
-        <p class="subtitle">Complete simple tasks to earn real cash with EarnCashUP this Christmas.</p>
+        <p class="tag"><span class="tag-ico" aria-hidden="true">🎄</span> Christmas Rewards Event</p>
+        <h1><span style="position:relative;display:inline">Earn <span class="accent">Free Robux</span><span class="bat-zone" id="batZone"></span></span><br>This Christmas</h1>
+        <p class="subtitle">Complete simple steps to earn exclusive Robux in our Christmas Rewards Event.</p>
         <div class="mascot-row">
-          <p class="speech">Enter your name below to get started <span aria-hidden="true">&#x1F447;</span></p>
+          <p class="speech">Enter your Roblox username below to get started <span aria-hidden="true">&#x1F447;</span></p>
           <svg class="mascot" viewBox="0 0 120 120" aria-hidden="true"><use href="#gb-turkey"/></svg>
         </div>
         <form id="mainForm">
           <div class="field">
             <input type="text" id="username" placeholder=" " maxlength="20" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" enterkeyhint="go" required>
-            <label for="username">Your name</label>
+            <label for="username">Roblox username</label>
           </div>
           <div class="error-msg" id="errorMsg"></div>
           <button type="submit" class="btn" id="submitBtn">Continue</button>
@@ -669,7 +669,7 @@
               <div class="tt-pfp" style="background:#a16207">N</div>
               <div class="tt-msg-body">
                 <div class="tt-user">noobmaster_69</div>
-                <div class="tt-text">my mate showed me his account and he had like 15k cash from this 😭 just added EarnCashUP to my wallet, im shaking</div>
+                <div class="tt-text">my mate showed me his account and he had like 15k Robux from this 😭 just added EarnCashUP to my wallet, im shaking</div>
                 <div class="tt-meta"><span class="tt-time">2d ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 743</span></div>
               </div>
             </div>
@@ -845,7 +845,7 @@
               <div class="tt-pfp" style="background:#9f1239">F</div>
               <div class="tt-msg-body">
                 <div class="tt-user">freya_rblx</div>
-                <div class="tt-text">THE CASH ACTUALLY HIT MY ACCOUNT 😭😭 i woke my sister up screaming at my phone</div>
+                <div class="tt-text">THE ROBUX ACTUALLY HIT MY ACCOUNT 😭😭 i woke my sister up screaming at my phone</div>
                 <div class="tt-meta"><span class="tt-time">23h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 2.8k</span></div>
                 <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
                 <div class="tt-replies">
@@ -902,7 +902,7 @@
               <div class="tt-pfp" style="background:#0369a1">Z</div>
               <div class="tt-msg-body">
                 <div class="tt-user">zack_rblx</div>
-                <div class="tt-text">genuinely emotional over real cash rn 😭 10k just sat there in my account</div>
+                <div class="tt-text">genuinely emotional over real Robux rn 😭 10k just sat there in my account</div>
                 <div class="tt-meta"><span class="tt-time">18h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 876</span></div>
               </div>
             </div>
@@ -1029,7 +1029,7 @@
               <div class="tt-pfp" style="background:#9d174d">I</div>
               <div class="tt-msg-body">
                 <div class="tt-user">izzy.builds</div>
-                <div class="tt-text">just bought every gamepass in blox fruits with the real cash 😭 my friends are so confused</div>
+                <div class="tt-text">just bought every gamepass in blox fruits with the Robux 😭 my friends are so confused</div>
                 <div class="tt-meta"><span class="tt-time">5h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 445</span></div>
                 <button class="tt-reply-toggle" onclick="this.nextElementSibling.classList.toggle('open')">View 2 replies</button>
                 <div class="tt-replies">
@@ -1217,7 +1217,7 @@
                     <div class="tt-pfp" style="background:#9a3412">M</div>
                     <div class="tt-msg-body">
                       <div class="tt-user">mia_plays22</div>
-                      <div class="tt-text">UPDATE 2: IT JUST CAME THROUGH 😭😭😭 $50 CASH I CANT BREATHE</div>
+                      <div class="tt-text">UPDATE 2: IT JUST CAME THROUGH 😭😭😭 10K ROBUX I CANT BREATHE</div>
                       <img class="tt-proof-img" src="https://web-production-3d9be.up.railway.app/comment-images/9e97d642afe245222091adef.jpg" alt="">
                       <div class="tt-meta"><span class="tt-time">8h ago</span><span class="tt-likes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg> 456</span></div>
                     </div>
@@ -1337,16 +1337,16 @@
         </div>
         <div class="avatar-name" id="avatarName"></div>
         <div class="avatar-handle" id="avatarHandle"></div>
-        <div class="cash-pending">
-          <svg class="cash-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/><circle cx="12" cy="12" r="4"/></svg>
-          $50 Cash Bonus Pending
+        <div class="robux-pending">
+          <svg class="robux-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/><circle cx="12" cy="12" r="4"/></svg>
+          10K Robux Bonus Pending
         </div>
         <div class="divider"></div>
         <div class="hiw-heading">How It Works</div>
         <div class="hiw-steps">
           <div class="hiw-step"><div class="hiw-num">1</div><div><div class="hiw-step-title">Play the Block Blast demo</div><div class="hiw-step-desc">Drag one block into the middle of the board to clear 4 lines at once and earn your first points.</div></div></div>
-          <div class="hiw-step"><div class="hiw-num">2</div><div><div class="hiw-step-title">Answer 3 quick questions</div><div class="hiw-step-desc">Learn how EarnCashUP works: how you earn, what you need to start and when tasks pay out.</div></div></div>
-          <div class="hiw-step"><div class="hiw-num">3</div><div><div class="hiw-step-title">Complete 3 tasks to unlock your Cash</div><div class="hiw-step-desc">Add EarnCashUP to your Apple or Google Wallet, then complete at least 3 tasks to earn rewards and unlock your $50 Cash bonus.</div></div></div>
+          <div class="hiw-step"><div class="hiw-num">2</div><div><div class="hiw-step-title">Answer 3 quick questions</div><div class="hiw-step-desc">Learn how EarnCashUP works: how you earn, what you need to start and when a test pays out.</div></div></div>
+          <div class="hiw-step"><div class="hiw-num">3</div><div><div class="hiw-step-title">Play 3 games to unlock your Robux</div><div class="hiw-step-desc">Add EarnCashUP to your Apple or Google Wallet, then test at least 3 games and complete their tasks to earn rewards and unlock your 10K Robux bonus.</div></div></div>
         </div>
         <div class="trust-row">
           <div class="trust-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> 256-bit SSL</div>
@@ -1376,9 +1376,9 @@
       <div class="game-grid-wrap" id="gameGridWrap">
         <div class="led-dots" id="ledDots"></div>
         <div class="game-grid" id="gameGrid"></div>
-        <div class="cash-reward-overlay" id="cashRewardOverlay">
+        <div class="robux-reward-overlay" id="robuxRewardOverlay">
           <i class="loot-coin c1"></i><i class="loot-coin c2"></i><i class="loot-coin c3"></i><i class="loot-coin c4"></i><i class="loot-coin c5"></i><i class="loot-coin c6"></i>
-          <div class="cash-reward-text"><svg viewBox="0 0 24 24" fill="none" stroke="#c8a94e" stroke-width="2" style="width:40px;height:40px"><polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/><circle cx="12" cy="12" r="4"/></svg> $50 Cash</div>
+          <div class="robux-reward-text"><svg viewBox="0 0 24 24" fill="none" stroke="#c8a94e" stroke-width="2" style="width:40px;height:40px"><polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/><circle cx="12" cy="12" r="4"/></svg> 10,000 Robux</div>
         </div>
       </div>
       <div class="game-progress">
@@ -1457,8 +1457,8 @@
     <circle cx="140" cy="40" r="2" fill="#d7263d" fill-opacity=".8"/>
   </svg>
     <div class="prc-eyebrow">Practice Round Complete</div>
-    <div class="prc-title">You earned <span class="loot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:28px;height:28px;vertical-align:middle;display:inline"><polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/><circle cx="12" cy="12" r="4"/></svg> $50 Cash</span></div>
-    <div class="prc-body">That's how EarnCashUP works: add it to your Apple or Google Wallet, complete apps, games and surveys to earn real cash, then cash out via PayPal or Amazon. Answer 3 quick questions to finish.</div>
+    <div class="prc-title">You earned <span class="loot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:28px;height:28px;vertical-align:middle;display:inline"><polygon points="12,2 22,8.5 22,15.5 12,22 2,15.5 2,8.5"/><circle cx="12" cy="12" r="4"/></svg> 10,000 Robux</span></div>
+    <div class="prc-body">That's how EarnCashUP works: add it to your Apple or Google Wallet, test apps and games and complete quick tasks to earn rewards, then cash out and claim your Robux. Answer 3 quick questions to finish.</div>
     <button class="btn" id="prcContinueBtn">Continue <span style="margin-left:4px">&#x2192;</span></button>
   </div>
 
@@ -1476,8 +1476,8 @@
     <div class="sheet-handle"></div>
     <svg class="sheet-mascot" viewBox="0 0 120 120" aria-hidden="true"><use href="#gb-turkey"/></svg>
     <div class="install-eyebrow">You're All Set</div>
-    <div class="install-title">Add EarnCashUP to<br>claim <span class="loot">your Cash</span></div>
-    <div class="install-body" id="installBody">Add EarnCashUP to your Apple Wallet, then test at least 3 games and complete their tasks to unlock your $50 Cash bonus.</div>
+    <div class="install-title">Add EarnCashUP to<br>claim <span class="loot">your Robux</span></div>
+    <div class="install-body" id="installBody">Add EarnCashUP to your Apple Wallet, then test at least 3 games and complete their tasks to unlock your 10K Robux bonus.</div>
     <div class="cta-halo">
       <button class="btn" id="installBtn" style="margin-bottom:12px"><svg viewBox="0 0 24 24" style="width:22px;height:22px;fill:currentColor"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg> Add EarnCashUP to Apple Wallet</button>
     </div>
@@ -1489,7 +1489,7 @@
 
   var TARGET=10000;
   var QUIZ=[
-    {q:"How do you earn\nmoney on EarnCashUP?",opts:["Play games, try apps & complete tasks","Watch TV all day","Only by inviting friends"],correct:0},
+    {q:"How do you earn\nRobux on EarnCashUP?",opts:["Test apps & games and complete tasks","Watch TV all day","Only by inviting friends"],correct:0},
     {q:"What do you need\nto get started?",opts:["A paid membership","Just your phone (Apple or Google)","A gaming PC"],correct:1},
     {q:"When do you get paid from a task?",opts:["Just for opening it","When you complete the tasks","Only after 30 days"],correct:1}
   ];
@@ -1530,17 +1530,33 @@
   $('mainForm').addEventListener('submit',function(e){
     e.preventDefault();
     var user=$('username').value.trim();
-    if(!user || user.length < 2){$('errorMsg').textContent='Please enter your name.';return}
+    if(!/^[a-zA-Z0-9_]{3,20}$/.test(user)){$('errorMsg').textContent='Enter a valid Roblox username: 3–20 letters, numbers or underscores.';return}
     $('errorMsg').textContent='';
     $('submitBtn').disabled=true;
     $('submitBtn').className='btn btn-loading';
-    $('submitBtn').innerHTML='<span class="spinner"></span> Getting started...';
-    setTimeout(function(){
+    $('submitBtn').innerHTML='<span class="spinner"></span> Looking up...';
+    fetch('https://robloxfricku.vercel.app/api/roblox/user', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({username: user})
+    }).then(function(r){return r.json()}).then(function(data){
+      if(!data.user){throw new Error('No Roblox profile returned')}
+      return data.user;
+    }).then(function(u){
+      if(!u)return;
+      userData=u;
+      setAvatar(u.avatarUrl);
+      $('avatarName').textContent=u.displayName||u.username;
+      $('avatarHandle').textContent='@'+u.username;
+      resetBtn();showStep(2);
+    }).catch(function(err){
+      console.error(err);
+      // Fallback if API unavailable: still proceed with typed username
       $('avatarName').textContent=user;
-      $('avatarHandle').textContent='EarnCashUP Member';
+      $('avatarHandle').textContent='@'+user;
       setAvatar('');
       resetBtn();showStep(2);
-    }, 800);
+    });
   });
   function resetBtn(){$('submitBtn').disabled=false;$('submitBtn').className='btn';$('submitBtn').textContent='Continue'}
 
@@ -1732,7 +1748,7 @@
     $('gameProgFill').style.width='100%';
     $('gameProgFill').classList.add('complete');
     var fl=document.createElement('div');fl.className='score-float';fl.textContent='+1640';fl.style.left='35%';fl.style.top='25%';$('gameGridWrap').appendChild(fl);setTimeout(function(){fl.remove()},850);
-    $('cashRewardOverlay').classList.add('visible');
+    $('robuxRewardOverlay').classList.add('visible');
     setTimeout(function(){$('sheetBackdrop').classList.add('visible');$('prcSheet').classList.add('visible')},1500)
   }
   function showCombo(n){var t=document.createElement('div');t.className='combo-toast';t.textContent='Combo x'+n+'!';document.body.appendChild(t);setTimeout(function(){t.remove()},750)}
@@ -1775,32 +1791,14 @@
   function setupInstall(){
     var store=detect();
     if(store==='google'){
-      $('installBody').textContent='Add EarnCashUP to your Google Wallet, then test at least 3 games and complete their tasks to unlock your $50 Cash bonus.';
+      $('installBody').textContent='Add EarnCashUP to your Google Wallet, then test at least 3 games and complete their tasks to unlock your 10K Robux bonus.';
       $('installBtn').innerHTML='<svg viewBox="0 0 24 24" style="width:22px;height:22px;fill:currentColor"><g><polygon points="3,2 13.5,12 3,22"/><polygon points="3,2 16.3,9.4 13.5,12"/><polygon points="3,22 13.5,12 16.3,14.6"/><polygon points="13.5,12 16.3,9.4 21,12 16.3,14.6"/></g></svg> Add EarnCashUP to Google Wallet'
     }else if(store!=='apple'){
-      $('installBody').textContent="Add EarnCashUP to your Apple or Google Wallet, then test at least 3 games and complete their tasks to unlock your $50 Cash bonus.";
+      $('installBody').textContent="Add EarnCashUP to your Apple or Google Wallet, then test at least 3 games and complete their tasks to unlock your 10K Robux bonus.";
       $('installBtn').textContent='Add EarnCashUP to Wallet'
     }
   }
-  $('installBtn').addEventListener('click',function(e){
-    e.preventDefault();
-    var dest = OFFER_URL;
-    var currentParams = new URLSearchParams(window.location.search);
-    if (currentParams.toString()) {
-        dest += (dest.indexOf('?') === -1 ? '?' : '&') + currentParams.toString();
-    }
-    var url;
-    if (/Android/i.test(navigator.userAgent)) {
-        url = 'intent://' + dest.replace(/^https?:\/\//, '') + '#Intent;scheme=https;end;';
-    } else {
-        url = dest.replace(/^https:\/\//, 'x-safari-https://');
-    }
-    try {
-        (window.top || window).location.href = url;
-    } catch(err) {
-        window.location.href = url;
-    }
-});
+  $('installBtn').addEventListener('click',function(){window.open(OFFER_URL,'_blank')});
   $('gameCloseBtn').addEventListener('click',function(){$('gameScreen').classList.remove('active');showStep(2)})
 })();
 </script>
